@@ -1,4 +1,12 @@
 # CHANGELOG.md
+## [0.10.3] - 2026-11-29
+### Added
+- 
+### Fixed
+- Devcontainer should point to 0.10.1 image
+### Changed
+- 
+
 ## [0.10.2] - 2026-11-23
 ### Added
 - Add release into the ci-promotion workflow
