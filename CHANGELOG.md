@@ -1,4 +1,16 @@
 # CHANGELOG.md
+## [0.11.1] - 2026-12-31
+### Added
+- User Guide title page shows an optional organizational logo. Replace the
+  placeholder `images/org_logo.png`, or delete it if you have no organization
+- User Guide title page is marked "Under Development" until the core is certified
+### Removed
+- chiselWare logo from the core repository
+
+## [0.11.0] - 2026-12-12
+### Changed
+- Update to chiselWare 0.11.0
+
 ## [0.10.3] - 2026-11-29
 ### Added
 - 

@@ -51,10 +51,21 @@
 \pagestyle{fancy}
 \pagenumbering{arabic}
 
+% -- Title page logos ---------------------------------------------------------
+% Organizational logo: replace images/org_logo.png, or delete it if none.
+% Status mark: set automatically. Do not edit it, and do not add the chiselWare
+% logo to this repository. The chiselWare release workflow supplies it.
+\newcommand{\statusmark}{%
+  \IfFileExists{images/chiselWare_Logo_RGB_300.png}%
+    {\includegraphics[width=5cm]{images/chiselWare_Logo_RGB_300.png}}%
+    {\includegraphics[width=5cm]{images/under_development.png}}}
+\newcommand{\titlelogos}{%
+  \IfFileExists{images/org_logo.png}%
+    {\includegraphics[width=8cm]{images/org_logo.png}\\[20pt]}{}%
+  \statusmark\\[50pt]}
+
 \title{
-% The chiselWare logo may only be used on certified cores
-\includegraphics[width=8cm] {images/chiselWare_Logo_RGB_300.png}\vspace{50pt}
-\vspace{10pt} \\
+\titlelogos
 \textbf{Dff \\
   Product User Guide} \\
 {\small{\textcolor{slate-grey}{\url{https://github.com/chiselware/00-000-dff}}}} \\ % chktex 8
